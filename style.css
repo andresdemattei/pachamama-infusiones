@@ -616,3 +616,15 @@ dialog .items {
     width: 30px;
   }
 }
+.hero {
+  background-color: #09291f;
+}
+.cards article {
+  min-width: 0;
+}
+.product {
+  width: 100%;
+}
+.filters button {
+  min-height: 42px;
+}

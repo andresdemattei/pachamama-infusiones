@@ -77,24 +77,8 @@ function render() {
     found
       .slice(0, limit)
       .map(
-        ({
-          title,
-          cat,
-          i,
-        }) => `<article><div class="product zoom"><img src="${pic(i)}" loading="lazy" alt="${title}"></div><div class="kicker">${cats[cat]}</div><h3>${title}</h3><button class="row" data-i="${i}"><svg aria-hidden="true" class="lucide lucide-plus"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M5 12h14" />
-  <path d="M12 5v14" />
-</svg> ${list[i] ? "En lista (" + list[i] + ")" : "Sumar a mi lista"}</button></article>`,
+        ({ title, cat, i }) =>
+          `<article><div class="product zoom"><img src="${pic(i)}" loading="lazy" alt="${title}"></div><div class="kicker">${cats[cat]}</div><h3>${title}</h3><button class="row" data-i="${i}"><svg aria-hidden="true" class="lucide lucide-plus"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <path d="M5 12h14" />   <path d="M12 5v14" /> </svg> ${list[i] ? "En lista (" + list[i] + ")" : "Sumar a mi lista"}</button></article>`,
       )
       .join("") ||
     '<div><p>Sin coincidencias.</p><button class="reset">Ver todo el catálogo</button></div>';
@@ -130,34 +114,8 @@ function bag() {
   $(".items").innerHTML =
     ids
       .map(
-        (
-          i,
-        ) => `<div class="row between"><img src="${pic(i)}" alt=""><strong>${products[i][0]}</strong><div class="row"><button data-i2="${i}" aria-label="Restar ${products[i][0]}"><svg aria-hidden="true" class="lucide lucide-minus"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M5 12h14" />
-</svg></button>${list[i]}<button data-i2="${i}" aria-label="Sumar ${products[i][0]}" ${list[i] === 99 ? "disabled" : ""}><svg aria-hidden="true" class="lucide lucide-plus"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M5 12h14" />
-  <path d="M12 5v14" />
-</svg></button></div></div>`,
+        (i) =>
+          `<div class="row between"><img src="${pic(i)}" alt=""><strong>${products[i][0]}</strong><div class="row"><button data-i2="${i}" aria-label="Restar ${products[i][0]}"><svg aria-hidden="true" class="lucide lucide-minus"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <path d="M5 12h14" /> </svg></button>${list[i]}<button data-i2="${i}" aria-label="Sumar ${products[i][0]}" ${list[i] === 99 ? "disabled" : ""}><svg aria-hidden="true" class="lucide lucide-plus"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <path d="M5 12h14" />   <path d="M12 5v14" /> </svg></button></div></div>`,
       )
       .join("") ||
     '<p>Todavía no agregaste productos.</p><a href="#tienda" class="btn">Ver catálogo</a>';
