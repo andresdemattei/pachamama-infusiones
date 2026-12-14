@@ -1,6 +1,9 @@
 # Pachamama Blends
 
-[Abrir la demo](https://pachamama-infusiones.glassylamb256.chatgpt.site)
+[![Abrir demo](.github/abrir-demo.svg)](https://pachamama-infusiones.glassylamb256.chatgpt.site/)
+
+[Ver en el navegador](https://pachamama-infusiones.glassylamb256.chatgpt.site/) · Sin instalación ni inicio de sesión.
+
 Propuesta independiente de demostración para Junín, Buenos Aires. No es el sitio oficial. No procesa transacciones.
 
 ## Uso
